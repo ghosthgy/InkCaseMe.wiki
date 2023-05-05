@@ -1,0 +1,54 @@
+Home
+HowToLoveChina edited this page on Apr 24, 2017 · [16 revisions](https://github.com/HowToLoveChina/InkCaseMe/wiki/Home/_history)
+ Pages 3
+Find a page…
+[Home](https://github.com/HowToLoveChina/InkCaseMe/wiki)
+[InkCase Plus](https://github.com/HowToLoveChina/InkCaseMe/wiki/InkCase--Plus)
+[开发指南](https://github.com/HowToLoveChina/InkCaseMe/wiki/%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
+Clone this wiki locally
+https://github.com/HowToLoveChina/InkCaseMe.wiki.git
+Welcome to the InkCaseMe wiki!
+
+Q1:20170406固件按一次会翻两次
+
+A:把常见问题里的 1. 20170406固件刷两次问题 目录下两个文件拷贝到U盘，重启即可
+
+Q2:刷机时在校验 system分区时出错
+
+A: 1.在刷机时校验system时出错了，那么只保留user的勾，再“执行”一次，重启后可能就好了
+
+Q3:重启后看到两个盘符怎么办?
+
+A:下载原版固件，然后先做低格，然后把原版刷进去。接着再刷新系统的。
+
+Q4:重启后看到一个盘符但是屏上不显示开机图。
+
+A: 重新刷user分区，多次失败按Q3处理 , 或是在windows里格式化成FAT分区，将本项目如的“应用相关”下的内容，复制过去。
+
+Q5:如何激活电池？
+
+A: 从USB接口处打开后盖，用万能充引出正负极，连接板上电池的正负级极，30秒左右即可，连USB开机。
+
+Q6:需要换电池么？
+
+A: 以个人愚见，完全可以不换，正常看书几个小时没问题。
+
+Q7:如何打磨外壳？
+
+A: 用斜口钳剪去多余的部分，用钢皮尺将毛糙部分刮净，再用瓦楞纸箱或细砂皮，打磨光滑。
+
+Q8: 如何更新PHP解释器
+
+A: 将更新目录中的php和update.sh 放到U盘，然后重启，即可。
+
+Q9: 如何关机，让设备更省电？
+
+A: 更新到最新的ebook.php ，在ebook菜单创建一个 off.txt 当选择这个文件时，就关闭系统
+
+Q10:如何更换电纸书的字体?
+
+A: 在 ebook/ebook.php 找到 "/opt/qte/fonts/msyh.ttf" 字样改成自己的字体文件 U盘根目录是 /mnt/udisk 。 比如放一个blod.ttf 在u盘根上，那么写成 /mnt/udisk/bolod.ttf 即可。
+
+Q11:如何制作自己的刷机固件
+
+A: https://wiztrader.ctfile.com/fs/13954143-199651049 mount_bin.sh 可以用来挂载，修改完以后 build_img.sh 生成img，复制到原有刷机包中即可
